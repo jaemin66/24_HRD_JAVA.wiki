@@ -80,3 +80,4 @@
 
     def vitamin(self):
         print('비타민 C가 풍부하다.')
+* def __init__(self, name, student_id, department): --- init의 의미는 맴버변수들을 초기화 하는 것
